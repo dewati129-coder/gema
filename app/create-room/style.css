@@ -1,0 +1,39 @@
+/* select bahasa */
+.box select {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  color: black; /* ini yang lu minta */
+  font-weight: 500;
+}
+
+/* tombol */
+.box button {
+  padding: 12px 25px;
+  border-radius: 999px;
+  border: none;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+  color: black;
+
+  transition: all 0.15s ease;
+}
+
+/* hover */
+.box button:hover {
+  transform: scale(1.05);
+}
+
+/* efek pencet */
+.box button:active {
+  transform: scale(0.95);
+}
+
+.box button:first-of-type {
+  background: #ffffff;
+}
+
+.box button:last-of-type {
+  background: #dfeff2;
+}

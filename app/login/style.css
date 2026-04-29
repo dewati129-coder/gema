@@ -1,0 +1,64 @@
+.container{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  background:#ececec;
+  padding:40px;
+}
+
+.left{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.right{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.box{
+  width:340px;
+  background:#89A9AF;
+  padding:30px;
+  border-radius:24px;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+.input{
+  width:100%;
+  padding:16px 20px;
+  border:none;
+  border-radius:999px;
+  font-size:16px;
+  outline:none;
+  background:white;
+  color:#111;          /* ini bikin tulisan item */
+  font-weight:500;
+}
+
+.input::placeholder{
+  color:#7b8794;
+}
+
+.main-btn{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:999px;
+  background:#dbe7ea;
+  color:#111;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.main-btn:hover{
+  transform:translateY(-2px);
+}

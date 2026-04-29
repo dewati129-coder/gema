@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.room-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.room-card {
+  width: 100%;
+  max-width: 900px;
+  min-height: 520px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  border-radius: 28px;
+  padding: 35px 45px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.logo {
+  width: auto;
+  margin-bottom: 20px;
+}
+
+.divider {
+  height: 2px;
+  width: 100%;
+  background: rgba(255,255,255,0.35);
+  margin-bottom: 30px;
+}
+
+.waiting {
+  text-align: center;
+  margin-top: 120px;
+  font-size: 32px;
+  font-weight: 600;
+  color: white;
+}
+
+.leaderboard {
+  margin-top: 20px;
+}
+
+.player-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  margin-bottom: 15px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.18);
+  color: white;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.start-btn {
+  margin-top: 40px;
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 999px;
+  background: white;
+  color: #222;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.start-btn:hover {
+  transform: scale(1.02);
+}
+
+.start-btn:active {
+  transform: scale(0.97);
+}
